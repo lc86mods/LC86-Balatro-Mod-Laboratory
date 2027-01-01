@@ -1,0 +1,18 @@
+{
+  "id": "LC86",
+  "name": "LC86 Mod Laboratory",
+  "display_name": "LC86",
+  "author": [
+    "LC86 Media"
+  ],
+  "description": "LC86 sandbox menu, live rarity control, original soundtrack, ten original Jokers, Voucher, Planet and Tarot.",
+  "prefix": "lc86",
+  "main_file": "main.lua",
+  "priority": 0,
+  "badge_colour": "245D6D",
+  "badge_text_colour": "E7FAFF",
+  "version": "1.0.0",
+  "dependencies": [
+    "Steamodded (>=1.0.0~BETA-1221a)"
+  ]
+}
